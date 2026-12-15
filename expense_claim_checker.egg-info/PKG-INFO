@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: expense-claim-checker
+Version: 0.1.0
+Summary: Deterministic data and decision layer for the ValueHealth expense claim checker
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: psycopg[binary]==3.2.10
+Provides-Extra: dev
+Requires-Dist: pytest==8.3.4; extra == "dev"
+Dynamic: license-file

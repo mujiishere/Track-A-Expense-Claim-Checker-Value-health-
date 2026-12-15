@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expense-claim-checker"
+version = "0.1.0"
+description = "Deterministic data and decision layer for the ValueHealth expense claim checker"
+requires-python = ">=3.10"
+dependencies = [
+  "psycopg[binary]==3.2.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["expense_checker*"]

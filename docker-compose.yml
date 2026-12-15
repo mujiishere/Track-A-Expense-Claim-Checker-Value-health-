@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: expense_checker
+      POSTGRES_USER: expense_checker
+      POSTGRES_PASSWORD: expense_checker
+    ports:
+      - "5432:5432"
+    volumes:
+      - expense_checker_pgdata:/var/lib/postgresql/data
+
+volumes:
+  expense_checker_pgdata:
