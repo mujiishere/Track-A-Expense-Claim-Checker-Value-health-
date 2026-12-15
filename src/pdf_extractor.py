@@ -31,7 +31,9 @@ def write_text_to_pdf(text: str, output_path: str | Path) -> Path:
             c.showPage()
             c.setFont("Helvetica", 11)
             y = height - 50
-        c.drawString(50, y, line[:100])
+        # Standard Helvetica PDF font lacks Unicode Rupee (₹); render as "Rs. " so pdfplumber reads cleanly
+        safe_line = line.replace("₹", "Rs. ")
+        c.drawString(50, y, safe_line[:100])
         y -= 18
     c.save()
     return out

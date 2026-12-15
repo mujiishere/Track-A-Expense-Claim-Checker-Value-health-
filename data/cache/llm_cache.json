@@ -112,5 +112,996 @@
     "nights": null,
     "is_airport_trip": false,
     "has_alcohol": false
+  },
+  "extract:eee54436db116a52cc1f8cef": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-101-9c20b9ea",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali",
+        "amount": 650.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:b4b644002ace3f6cc5aa8e3b": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-102-9c20b9ea",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 950.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 950.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:6f07170192e46231346c98f8": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-101-068c976d",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali",
+        "amount": 650.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:b51838f80814d4bd838abbcb": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-102-068c976d",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 950.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 950.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:a84d2e0b279f6e3e3f9729f9": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-101-7de59b2d",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali",
+        "amount": 650.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:b9aa99baa2f6cac3186da7a4": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-102-7de59b2d",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 950.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 950.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:69462152538ce5790ef2e38c": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-2026001",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 799.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali Meal",
+        "amount": 799.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:2cc3a868312976357fe03d1e": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:414232507ccfac9810dedf2b": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:ebe2f344a70f9733753c5f8e": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-2026003",
+    "bill_date": "2026-02-03",
+    "bill_time": null,
+    "amount": 801.0,
+    "category": "meal",
+    "gst_number": "07AAACM0211B1Z2",
+    "items": [
+      {
+        "description": "Dinner Buffet",
+        "amount": 801.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:dbf51410328819df628509ed": {
+    "decision": "reject",
+    "rule_id": "M-1"
+  },
+  "b2:2a505126cd77b6a42fc4d72a": {
+    "decision": "reject",
+    "rule_id": "M-1"
+  },
+  "extract:5e97636e7f6a2bc30a4f3e6c": {
+    "vendor": "Uber India",
+    "bill_number": "INV-2026004",
+    "bill_date": "2026-02-01",
+    "bill_time": "20:59:00",
+    "amount": 450.0,
+    "category": "cab",
+    "gst_number": null,
+    "items": [
+      {
+        "description": "Local city ride",
+        "amount": 450.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:f0ae98af73eb9965f7066138": {
+    "decision": "reject",
+    "rule_id": "C-1"
+  },
+  "b2:0e44430bdc1affd8fedb93ec": {
+    "decision": "reject",
+    "rule_id": "C-1"
+  },
+  "extract:93c1e4c9c1cfb73d99c4e153": {
+    "vendor": "Ola Cabs",
+    "bill_number": "INV-2026005",
+    "bill_date": "2026-02-01",
+    "bill_time": "21:01:00",
+    "amount": 480.0,
+    "category": "cab",
+    "gst_number": null,
+    "items": [
+      {
+        "description": "Late night office return",
+        "amount": 480.0
+      }
+    ],
+    "notes": "Late night office return",
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:adb58848c594c90571766d35": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:bb47b28617b430cf81bc8c9d": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:ef05a87ed10f713b69b339af": {
+    "vendor": "Meru Cabs",
+    "bill_number": "INV-2026006",
+    "bill_date": "2026-02-01",
+    "bill_time": "14:15:00",
+    "amount": 1200.0,
+    "category": "cab",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Cab ride from Kempegowda Airport Terminal 1",
+        "amount": 1200.0
+      }
+    ],
+    "notes": "Pickup: Kempegowda Airport Terminal 1",
+    "nights": null,
+    "is_airport_trip": true,
+    "has_alcohol": false
+  },
+  "b1:7cc526b2a5858786707af432": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:c49224039ed30c0fa39748e3": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:39acb33e8909322d9237e61b": {
+    "vendor": "Lemon Tree Hotel",
+    "bill_number": "INV-2026007",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 4000.0,
+    "category": "hotel",
+    "gst_number": "27AABCU9603R1ZM",
+    "items": [
+      {
+        "description": "Room Rent",
+        "amount": 4000.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:847fba2088d5882b3369ff62": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:38bcafac55140999b5d1c20e": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:5f82f4598c4094f1d53ea1cc": {
+    "vendor": "Taj Vivanta",
+    "bill_number": "INV-2026008",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 4001.0,
+    "category": "hotel",
+    "gst_number": "07AAACM0211B1Z2",
+    "items": [
+      {
+        "description": "Room Rent",
+        "amount": 4001.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:1e1a474253e94339284344a9": {
+    "decision": "needs_more_info",
+    "rule_id": "H-1"
+  },
+  "b2:b7011abae5ab34cc8c7d035c": {
+    "decision": "reject",
+    "rule_id": "H-1"
+  },
+  "extract:c8d89caefd06e90e91383311": {
+    "vendor": "Oberoi Luxury",
+    "bill_number": "INV-2026009",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 8500.0,
+    "category": "hotel",
+    "gst_number": "33AABCS1429B1Z8",
+    "items": [
+      {
+        "description": "Suite",
+        "amount": 8500.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:8087ba6daef7f8f36c7f45ed": {
+    "decision": "reject",
+    "rule_id": "H-2"
+  },
+  "b2:88d6f4af20cb83271929d38e": {
+    "decision": "reject",
+    "rule_id": "H-2"
+  },
+  "extract:af123d741bfe5f4703761b87": {
+    "vendor": "Brewsky Pub",
+    "bill_number": "INV-2026012",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Craft Beer",
+        "amount": 350.0
+      },
+      {
+        "description": "Pasta",
+        "amount": 300.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": true
+  },
+  "b1:c8939a7b6ce38906e5a6a1c3": {
+    "decision": "reject",
+    "rule_id": "M-2"
+  },
+  "b2:8e786bab7010d2aa8e7107e4": {
+    "decision": "reject",
+    "rule_id": "M-2"
+  },
+  "extract:4f404c73a77bd25afff7a231": {
+    "vendor": "Cafe Coffee Day",
+    "bill_number": "INV-2026013",
+    "bill_date": "2026-02-06",
+    "bill_time": null,
+    "amount": 420.0,
+    "category": "meal",
+    "gst_number": null,
+    "items": [],
+    "notes": "Snacks outside travel dates",
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:cf2676badda8bb4dcc6811ee": {
+    "decision": "reject",
+    "rule_id": "G-2"
+  },
+  "b2:8b48eca28cda89d21999aefc": {
+    "decision": "reject",
+    "rule_id": "G-2"
+  },
+  "extract:73e9976246386d832614c40c": {
+    "vendor": "Treebo Inn",
+    "bill_number": "INV-2026014",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 2500.0,
+    "category": "hotel",
+    "gst_number": "29BADGST123",
+    "items": [
+      {
+        "description": "Room Tariff",
+        "amount": 2500.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:9ae6fc1ff89b364fe354ec6f": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:3d9ab73f5265e1b05ae02a6e": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:42efd1499e1487857ed230c7": {
+    "vendor": "MTR Restaurant",
+    "bill_number": "INV-2026015",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 700.0,
+    "category": "meal",
+    "gst_number": "27AABCU9603R1ZM",
+    "items": [
+      {
+        "description": "Dosa",
+        "amount": 200.0
+      },
+      {
+        "description": "Coffee",
+        "amount": 100.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:259ef84ac3f94ca8b56e6999": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:f0ae653a302704d08afd538b": {
+    "decision": "reject",
+    "rule_id": "G-4"
+  },
+  "extract:d12625c47aef6190359b1fee": {
+    "vendor": "Haldirams",
+    "bill_number": "INV-2026017",
+    "bill_date": "2026-02-13",
+    "bill_time": null,
+    "amount": 610.0,
+    "category": "meal",
+    "gst_number": "33AABCS1429B1Z8",
+    "items": [
+      {
+        "description": "Meal Box",
+        "amount": 610.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:20177c146937cea228208e37": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:5360f86021df445de443c71f": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:679dd000c7002bce4124a2a8": {
+    "vendor": "Ibis",
+    "bill_number": "INV-2026018",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 2200.0,
+    "category": "hotel",
+    "gst_number": "33AABCS1429B1Z8",
+    "items": [
+      {
+        "description": "Room Stay",
+        "amount": 2200.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:ee6e4244e3a9be7e3debe094": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:c78379fc947c15d299d877bd": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:88385df8012fe0d3af10e942": {
+    "vendor": "Ibis",
+    "bill_number": "INV-2026019",
+    "bill_date": "2026-02-13",
+    "bill_time": null,
+    "amount": 8400.0,
+    "category": "hotel",
+    "gst_number": "33AABCS1429B1Z8",
+    "items": [
+      {
+        "description": "Room Stay",
+        "amount": 8400.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:c09918d451f17f6eae7646ae": {
+    "decision": "reject",
+    "rule_id": "H-2"
+  },
+  "b2:99fa14bd0302083ce283d50e": {
+    "decision": "reject",
+    "rule_id": "H-2"
+  },
+  "extract:07eec0e2d55c95db5f31b58c": {
+    "vendor": "Ginger Hotel",
+    "bill_number": "INV-2026020",
+    "bill_date": "2026-02-14",
+    "bill_time": null,
+    "amount": 8400.0,
+    "category": "hotel",
+    "gst_number": "07AAACM0211B1Z2",
+    "items": [
+      {
+        "description": "Room Stay",
+        "amount": 8400.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:33ee6faff312eaaa8f175751": {
+    "decision": "reject",
+    "rule_id": "H-2"
+  },
+  "b2:5c5f5fad5d5a7eebb2f39686": {
+    "decision": "reject",
+    "rule_id": "H-2"
+  },
+  "extract:5a84fca2a122569b25f90995": {
+    "vendor": "BluSmart",
+    "bill_number": "INV-2026021",
+    "bill_date": "2026-02-13",
+    "bill_time": "14:15:00",
+    "amount": 1750.0,
+    "category": "cab",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "City transit",
+        "amount": 1750.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:214bf7d091b0f61e26a01030": {
+    "decision": "needs_more_info",
+    "rule_id": "C-2"
+  },
+  "b2:d563493290e130aea0046243": {
+    "decision": "reject",
+    "rule_id": "C-1"
+  },
+  "extract:c24895d0b9e91f169ce417cc": {
+    "vendor": "BluSmart",
+    "bill_number": "INV-2026023",
+    "bill_date": "2026-02-03",
+    "bill_time": "21:15:00",
+    "amount": 680.0,
+    "category": "cab",
+    "gst_number": "33AABCS1429B1Z8",
+    "items": [
+      {
+        "description": "City transit",
+        "amount": 680.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:d0b895378bbfb6653668657f": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:dd33c7a6df230ca928351bed": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:e1ad9aa7c09cc2da7942a566": {
+    "vendor": "Haldirams",
+    "bill_number": "INV-2026024",
+    "bill_date": "2026-02-04",
+    "bill_time": null,
+    "amount": 780.0,
+    "category": "meal",
+    "gst_number": "07AAACM0211B1Z2",
+    "items": [
+      {
+        "description": "Meal Box",
+        "amount": 780.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:12f57ce35fe2b71c65e57f6f": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:c4090a75a47050d065d9bbbe": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:869f746975fd429de506db9e": {
+    "vendor": "Marriott",
+    "bill_number": "INV-2026025",
+    "bill_date": "2026-02-04",
+    "bill_time": null,
+    "amount": 5500.0,
+    "category": "hotel",
+    "gst_number": "33AABCS1429B1Z8",
+    "items": [
+      {
+        "description": "Room Stay",
+        "amount": 5500.0
+      }
+    ],
+    "notes": null,
+    "nights": 1,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:09bc623717162a6d2dd8df09": {
+    "decision": "needs_more_info",
+    "rule_id": "H-1"
+  },
+  "b2:da35fb4617e37ab17f30239f": {
+    "decision": "reject",
+    "rule_id": "H-1"
+  },
+  "extract:c3d7f90f7cd30fe4ae2c8445": {
+    "vendor": "Trishna Seafood Mumbai",
+    "bill_number": "TR-441",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 780.0,
+    "category": "meal",
+    "gst_number": "27AABCU9603R1ZM",
+    "items": [
+      {
+        "description": "team lunch",
+        "amount": 780.0
+      }
+    ],
+    "notes": "Had team lunch",
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:c3c9aafd6f35efd83bc6842c": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:5ada32e67eea655740328df8": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:39e3c25582673f43e9c73ade": {
+    "vendor": "Saravana Bhavan",
+    "bill_number": "SB-882",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 1250.0,
+    "category": "meal",
+    "gst_number": "07AAACM0211B1Z2",
+    "items": [],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:b5eac8516c0bc836dc98d132": {
+    "decision": "reject",
+    "rule_id": "M-1"
+  },
+  "b2:5f045ab798a7a9c4749971b1": {
+    "decision": "reject",
+    "rule_id": "M-1"
+  },
+  "extract:63ec6578366e345a64a04103": {
+    "vendor": "Mainland China",
+    "bill_number": "MC-301",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 750.0,
+    "category": "meal",
+    "gst_number": "27AABCU9603R1ZM",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 750.0
+      }
+    ],
+    "notes": "Family birthday party celebration",
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:20894c3239f09f56c9364516": {
+    "decision": "reject",
+    "rule_id": "G-5"
+  },
+  "b2:49d8cc3360df6a179babfda5": {
+    "decision": "reject",
+    "rule_id": "M-1"
+  },
+  "extract:cb7374043312f60321e93cf1": {
+    "vendor": "Lemon Tree Hotel",
+    "bill_number": "LT-909",
+    "bill_date": "2026-02-09",
+    "bill_time": null,
+    "amount": 24000.0,
+    "category": "hotel",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [],
+    "notes": null,
+    "nights": 8,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:dcc302f11db93ed985ce1c87": {
+    "decision": "reject",
+    "rule_id": "H-3"
+  },
+  "b2:e3966f5394e08750a32395c5": {
+    "decision": "reject",
+    "rule_id": "H-3"
+  },
+  "extract:1de751d33870cb3389d0fb86": {
+    "vendor": "IRCTC Rail",
+    "bill_number": "IR-5510",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 5400.0,
+    "category": "train",
+    "gst_number": "07AAACM0211B1Z2",
+    "items": [
+      {
+        "description": "1AC Executive",
+        "amount": 5400.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "judgment:13515db9a4e1e17fd64844b4": {
+    "decision": "approve",
+    "reason": "Tatkal charges are allowed for urgent business travel such as server migration."
+  },
+  "b1:485468a4e791926ed3c44a36": {
+    "decision": "reject",
+    "rule_id": "T-3"
+  },
+  "b2:041ceec83a12dd6aca0e9273": {
+    "decision": "reject",
+    "rule_id": "T-3"
+  },
+  "extract:b0eaaeac3a02aa20f06520eb": {
+    "vendor": "Uber India",
+    "bill_number": "UB-771",
+    "bill_date": "2026-02-01",
+    "bill_time": "21:05:00",
+    "amount": 490.0,
+    "category": "cab",
+    "gst_number": null,
+    "items": [],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:dc1e9b67a2231ad4a8555247": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:93423bb0888fa19ac30aa4a7": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:f39031f1cbb55ab55070f6d2": {
+    "vendor": "Ola Cabs",
+    "bill_number": "OL-772",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 380.0,
+    "category": "cab",
+    "gst_number": null,
+    "items": [
+      {
+        "description": "Pickup: Indiranagar to Office",
+        "amount": 380.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:67e520b18d14968485043359": {
+    "decision": "reject",
+    "rule_id": "C-1"
+  },
+  "b2:d52731ee4866a078d7f9043b": {
+    "decision": "reject",
+    "rule_id": "C-1"
+  },
+  "extract:2fdf9d3373251782986638a6": {
+    "vendor": "The Irish House",
+    "bill_number": "IH-202",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 900.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Kingfisher Ultra Pint",
+        "amount": 450.0
+      },
+      {
+        "description": "Burger",
+        "amount": 450.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": true
+  },
+  "b1:72829e89aec7589833b88567": {
+    "decision": "reject",
+    "rule_id": "M-2"
+  },
+  "b2:1ed1169607a53fae5fc8861b": {
+    "decision": "reject",
+    "rule_id": "M-2"
+  },
+  "extract:72125c4e8e7d554f72a2137e": {
+    "vendor": "FabHotel",
+    "bill_number": null,
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "amount": 3200.0,
+    "category": "hotel",
+    "gst_number": null,
+    "items": [],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "b1:238099e8018e28b70132e7f1": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:4a117e9d0bb59f0d595245f3": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:86c7c556c425282c993a9865": {
+    "vendor": "BluSmart",
+    "bill_number": "BS-901",
+    "bill_date": "2026-02-01",
+    "bill_time": "11:30:00",
+    "amount": 1200.0,
+    "category": "cab",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Airport Terminal 2 drop",
+        "amount": 1200.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": true,
+    "has_alcohol": false
+  },
+  "b1:2dfe246547d0392f280fe535": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "b2:8c18a237460a2207078d01b1": {
+    "decision": "approve",
+    "rule_id": null
+  },
+  "extract:9d1d7f00936104eef47b925b": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-101-e1b75e36",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali",
+        "amount": 650.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:77f5b68597d124aad2bcce9d": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-102-e1b75e36",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 950.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 950.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:77828767ce585adbf3ff1057": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-101-bb52d3a1",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali",
+        "amount": 650.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:89b8c4468086ded7f8ea3967": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-102-bb52d3a1",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 950.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 950.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
   }
 }

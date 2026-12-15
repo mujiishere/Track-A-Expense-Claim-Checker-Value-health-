@@ -15,7 +15,7 @@
 - Boundary values around policy thresholds: meals ₹799/₹800/₹801, cabs 20:59/21:01/airport, hotels ₹4,000/₹4,001/₹8,500, trains ₹3,500/₹3,501
 
 ## Train / Dev / Sealed Test Split
-- `scripts/split_data.py` uses `SEED = 42` to shuffle indices and seal **30 claims** into `data/processed/sealed_test.json` and **70 claims** into `data/processed/dev.json`.
+- `scripts/split_data.py` uses `SEED = 42` to shuffle the first 100 claims and seal **30 claims** into `data/processed/sealed_test.json` and **70 claims** into `data/processed/dev.json`, then appends 10 harder messy/prose/OCR/judgment cases exclusively to `dev.json` (**80 dev claims total**; `35` marked `hand_reviewed: true`).
 - **Anti-leakage rule**: The sealed test split is created before any tuning or prompt iteration and evaluated only once at the end.
 
 ## Known Gaps & Label Circularity

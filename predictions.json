@@ -1,0 +1,392 @@
+[
+  {
+    "claim_id": "CLM-0002",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0010",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0011",
+    "decision": "needs_more_info",
+    "rule_id": "T-1",
+    "reason": "Needs more info under T-1: train fare \u20b93501.00 exceeds \u20b93,500 without prior approval.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0016",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "C-1",
+      "C-2",
+      "G-3",
+      "G-2",
+      "G-1"
+    ]
+  },
+  {
+    "claim_id": "CLM-0022",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "C-1",
+      "C-2",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0027",
+    "decision": "reject",
+    "rule_id": "C-1",
+    "reason": "Rejected under C-1: cab at 10:15 is neither after 21:00 nor an airport trip.",
+    "retrieved_rule_ids": [
+      "C-2",
+      "C-1",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0031",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "C-2",
+      "C-1",
+      "G-3",
+      "G-2",
+      "G-1"
+    ]
+  },
+  {
+    "claim_id": "CLM-0033",
+    "decision": "reject",
+    "rule_id": "C-1",
+    "reason": "Rejected under C-1: cab at 10:15 is neither after 21:00 nor an airport trip.",
+    "retrieved_rule_ids": [
+      "C-2",
+      "C-1",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0034",
+    "decision": "needs_more_info",
+    "rule_id": "C-2",
+    "reason": "Needs more info under C-2: cab fare \u20b91750.00 exceeds \u20b91,500 without prior approval.",
+    "retrieved_rule_ids": [
+      "C-1",
+      "C-2",
+      "G-3",
+      "G-2",
+      "G-1"
+    ]
+  },
+  {
+    "claim_id": "CLM-0038",
+    "decision": "reject",
+    "rule_id": "M-1",
+    "reason": "Rejected under M-1: day meal total \u20b91100.00 exceeds the \u20b9800.00 daily cap.",
+    "retrieved_rule_ids": [
+      "M-2",
+      "M-1",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0042",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0043",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "C-1",
+      "C-2",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0046",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0049",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0050",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "M-2",
+      "M-1",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0051",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "C-1",
+      "C-2",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0056",
+    "decision": "reject",
+    "rule_id": "H-2",
+    "reason": "Rejected under H-2: hotel rate \u20b98400.00/night exceeds maximum cap \u20b98,000/night.",
+    "retrieved_rule_ids": [
+      "H-3",
+      "H-2",
+      "H-1",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0057",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0066",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0071",
+    "decision": "reject",
+    "rule_id": "H-2",
+    "reason": "Rejected under H-2: hotel rate \u20b98400.00/night exceeds maximum cap \u20b98,000/night.",
+    "retrieved_rule_ids": [
+      "H-3",
+      "H-2",
+      "H-1",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0073",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0074",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "M-2",
+      "M-1",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0077",
+    "decision": "needs_more_info",
+    "rule_id": "C-2",
+    "reason": "Needs more info under C-2: cab fare \u20b91750.00 exceeds \u20b91,500 without prior approval.",
+    "retrieved_rule_ids": [
+      "C-1",
+      "C-2",
+      "G-3",
+      "G-2",
+      "G-1"
+    ]
+  },
+  {
+    "claim_id": "CLM-0079",
+    "decision": "reject",
+    "rule_id": "C-1",
+    "reason": "Rejected under C-1: cab at 10:15 is neither after 21:00 nor an airport trip.",
+    "retrieved_rule_ids": [
+      "C-2",
+      "C-1",
+      "G-3",
+      "G-2",
+      "G-1"
+    ]
+  },
+  {
+    "claim_id": "CLM-0081",
+    "decision": "needs_more_info",
+    "rule_id": "C-2",
+    "reason": "Needs more info under C-2: cab fare \u20b91750.00 exceeds \u20b91,500 without prior approval.",
+    "retrieved_rule_ids": [
+      "C-2",
+      "C-1",
+      "G-3",
+      "G-2",
+      "G-1"
+    ]
+  },
+  {
+    "claim_id": "CLM-0084",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "M-2",
+      "M-1",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0088",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "C-2",
+      "C-1",
+      "G-3",
+      "G-2",
+      "G-1"
+    ]
+  },
+  {
+    "claim_id": "CLM-0092",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  },
+  {
+    "claim_id": "CLM-0093",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "M-2",
+      "M-1",
+      "G-3",
+      "G-2",
+      "G-4"
+    ]
+  },
+  {
+    "claim_id": "CLM-0097",
+    "decision": "approve",
+    "rule_id": null,
+    "reason": "Approved: bill satisfies all applicable reimbursement rules.",
+    "retrieved_rule_ids": [
+      "T-3",
+      "T-1",
+      "T-2",
+      "G-3",
+      "G-2"
+    ]
+  }
+]

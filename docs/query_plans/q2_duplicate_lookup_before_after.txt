@@ -1,0 +1,22 @@
+-- Query:
+SELECT 1 FROM claims_history WHERE vendor = 'Udupi Sagar' AND bill_number = 'HIST-000100' AND bill_date = '2025-04-01' AND amount = 500.00;
+
+-- BEFORE (without idx_claims_history_unique_duplicate):
+Seq Scan on claims_history  (cost=0.00..1582.00 rows=1 width=4) (actual time=1.891..1.892 rows=0 loops=1)
+  Filter: ((vendor = 'Udupi Sagar'::text) AND ((bill_number)::text = 'HIST-000100'::text) AND (bill_date = '2025-04-01'::date) AND (amount = 500.00))
+  Rows Removed by Filter: 50000
+  Buffers: shared hit=582
+Planning:
+  Buffers: shared hit=5
+Planning Time: 0.077 ms
+Execution Time: 1.902 ms
+
+-- AFTER (with idx_claims_history_unique_duplicate):
+Index Only Scan using idx_claims_history_unique_duplicate on claims_history  (cost=0.41..4.44 rows=1 width=4) (actual time=0.012..0.012 rows=0 loops=1)
+  Index Cond: ((vendor = 'Udupi Sagar'::text) AND (bill_number = 'HIST-000100'::text) AND (bill_date = '2025-04-01'::date) AND (amount = 500.00))
+  Heap Fetches: 0
+  Buffers: shared hit=3
+Planning:
+  Buffers: shared hit=46
+Planning Time: 0.247 ms
+Execution Time: 0.026 ms

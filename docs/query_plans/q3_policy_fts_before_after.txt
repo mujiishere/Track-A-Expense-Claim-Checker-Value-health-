@@ -1,0 +1,56 @@
+-- Query:
+SELECT rule_id, title, ts_rank(tsv, websearch_to_tsquery('english', 'meal OR alcohol OR cap')) AS rank FROM policy_rules WHERE active = TRUE AND category IN ('meal', 'general') AND tsv @@ websearch_to_tsquery('english', 'meal OR alcohol OR cap') ORDER BY rank DESC LIMIT 5;
+
+-- BEFORE (without idx_policy_rules_tsv_gin):
+Limit  (cost=2.24..2.24 rows=1 width=86) (actual time=0.020..0.021 rows=2 loops=1)
+  Buffers: shared hit=2
+  ->  Sort  (cost=2.24..2.24 rows=1 width=86) (actual time=0.019..0.020 rows=2 loops=1)
+        Sort Key: (ts_rank(tsv, '''meal'' | ''alcohol'' | ''cap'''::tsquery)) DESC
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=2
+        ->  Seq Scan on policy_rules  (cost=0.00..2.23 rows=1 width=86) (actual time=0.009..0.012 rows=2 loops=1)
+              Filter: (active AND ((category)::text = ANY ('{meal,general}'::text[])) AND (tsv @@ '''meal'' | ''alcohol'' | ''cap'''::tsquery))
+              Rows Removed by Filter: 13
+              Buffers: shared hit=2
+Planning:
+  Buffers: shared hit=5
+Planning Time: 0.104 ms
+Execution Time: 0.033 ms
+
+-- AFTER (with idx_policy_rules_tsv_gin):
+Limit  (cost=2.24..2.24 rows=1 width=86) (actual time=0.051..0.052 rows=2 loops=1)
+  Buffers: shared hit=5
+  ->  Sort  (cost=2.24..2.24 rows=1 width=86) (actual time=0.050..0.051 rows=2 loops=1)
+        Sort Key: (ts_rank(tsv, '''meal'' | ''alcohol'' | ''cap'''::tsquery)) DESC
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=5
+        ->  Seq Scan on policy_rules  (cost=0.00..2.23 rows=1 width=86) (actual time=0.028..0.031 rows=2 loops=1)
+              Filter: (active AND ((category)::text = ANY ('{meal,general}'::text[])) AND (tsv @@ '''meal'' | ''alcohol'' | ''cap'''::tsquery))
+              Rows Removed by Filter: 13
+              Buffers: shared hit=2
+Planning:
+  Buffers: shared hit=63
+Planning Time: 0.892 ms
+Execution Time: 0.067 ms
+
+-- Note: policy_rules has only 15 rows so PostgreSQL prefers Seq Scan by cost.
+-- With enable_seqscan = off, GIN index usage is verified:
+Limit  (cost=25.69..25.69 rows=1 width=86) (actual time=0.044..0.045 rows=2 loops=1)
+  Buffers: shared hit=7
+  ->  Sort  (cost=25.69..25.69 rows=1 width=86) (actual time=0.043..0.044 rows=2 loops=1)
+        Sort Key: (ts_rank(tsv, '''meal'' | ''alcohol'' | ''cap'''::tsquery)) DESC
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=7
+        ->  Bitmap Heap Scan on policy_rules  (cost=21.66..25.68 rows=1 width=86) (actual time=0.031..0.034 rows=2 loops=1)
+              Recheck Cond: (tsv @@ '''meal'' | ''alcohol'' | ''cap'''::tsquery)
+              Filter: (active AND ((category)::text = ANY ('{meal,general}'::text[])))
+              Rows Removed by Filter: 5
+              Heap Blocks: exact=2
+              Buffers: shared hit=7
+              ->  Bitmap Index Scan on idx_policy_rules_tsv_gin  (cost=0.00..21.66 rows=1 width=0) (actual time=0.024..0.024 rows=11 loops=1)
+                    Index Cond: (tsv @@ '''meal'' | ''alcohol'' | ''cap'''::tsquery)
+                    Buffers: shared hit=5
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.085 ms
+Execution Time: 0.093 ms

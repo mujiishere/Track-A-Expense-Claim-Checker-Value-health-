@@ -99,7 +99,3 @@ CREATE UNIQUE INDEX IF NOT EXISTS idx_claims_history_unique_duplicate
 -- 3. GIN index on policy_rules.tsv for fast RAG full-text retrieval
 CREATE INDEX IF NOT EXISTS idx_policy_rules_tsv_gin
     ON policy_rules USING GIN (tsv);
-
--- Stretch: GIN index on raw_extracted JSONB for structured extraction audits
-CREATE INDEX IF NOT EXISTS idx_bills_raw_extracted_gin
-    ON bills USING GIN (raw_extracted);

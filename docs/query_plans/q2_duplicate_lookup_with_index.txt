@@ -1,9 +1,0 @@
--- Query:
-SELECT 1 FROM claims_history WHERE vendor = 'Udupi Sagar' AND bill_number = 'HIST-000100' AND bill_date = '2025-04-01' AND amount = 500.00;
-
--- Plan (with index):
-Index Only Scan using idx_claims_history_unique_duplicate on claims_history  (cost=0.41..4.44 rows=1 width=4) (actual time=0.013..0.013 rows=0 loops=1)
-  Index Cond: ((vendor = 'Udupi Sagar'::text) AND (bill_number = 'HIST-000100'::text) AND (bill_date = '2025-04-01'::date) AND (amount = 500.00))
-  Heap Fetches: 0
-Planning Time: 0.070 ms
-Execution Time: 0.023 ms

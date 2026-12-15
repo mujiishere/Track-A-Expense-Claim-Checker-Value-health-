@@ -1,0 +1,206 @@
+{
+  "dataset": "dev.json",
+  "total": 80,
+  "b0_majority_accuracy": 0.4875,
+  "b1_llm_only_accuracy": 0.8333,
+  "b2_rag_llm_accuracy": 0.8,
+  "ours_hybrid_accuracy": 0.9875,
+  "rule_citation_accuracy": 0.9756,
+  "rag_recall_at_5": 0.9512,
+  "per_category_accuracy": {
+    "meal": 0.963,
+    "cab": 1.0,
+    "hotel": 1.0,
+    "train": 1.0
+  },
+  "confusion_matrix": {
+    "approve": {
+      "approve": 39
+    },
+    "reject": {
+      "reject": 23,
+      "approve": 1
+    },
+    "needs_more_info": {
+      "needs_more_info": 17
+    }
+  },
+  "sample_failures_and_disagreements": [
+    {
+      "claim_id": "CLM-0008",
+      "category": "hotel",
+      "gold": {
+        "decision": "needs_more_info",
+        "rule": "H-1"
+      },
+      "ours": {
+        "decision": "needs_more_info",
+        "rule": "H-1",
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "needs_more_info",
+        "rule": "H-1"
+      },
+      "b2": {
+        "decision": "reject",
+        "rule": "H-1"
+      },
+      "notes": ""
+    },
+    {
+      "claim_id": "CLM-0014",
+      "category": "hotel",
+      "gold": {
+        "decision": "needs_more_info",
+        "rule": "G-1"
+      },
+      "ours": {
+        "decision": "needs_more_info",
+        "rule": "G-1",
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "approve",
+        "rule": null
+      },
+      "b2": {
+        "decision": "approve",
+        "rule": null
+      },
+      "notes": ""
+    },
+    {
+      "claim_id": "CLM-0015",
+      "category": "meal",
+      "gold": {
+        "decision": "needs_more_info",
+        "rule": "G-4"
+      },
+      "ours": {
+        "decision": "needs_more_info",
+        "rule": "G-4",
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "approve",
+        "rule": null
+      },
+      "b2": {
+        "decision": "reject",
+        "rule": "G-4"
+      },
+      "notes": ""
+    },
+    {
+      "claim_id": "CLM-0021",
+      "category": "cab",
+      "gold": {
+        "decision": "reject",
+        "rule": "C-1"
+      },
+      "ours": {
+        "decision": "reject",
+        "rule": "C-1",
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "needs_more_info",
+        "rule": "C-2"
+      },
+      "b2": {
+        "decision": "reject",
+        "rule": "C-1"
+      },
+      "notes": ""
+    },
+    {
+      "claim_id": "CLM-0025",
+      "category": "hotel",
+      "gold": {
+        "decision": "needs_more_info",
+        "rule": "H-1"
+      },
+      "ours": {
+        "decision": "needs_more_info",
+        "rule": "H-1",
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "needs_more_info",
+        "rule": "H-1"
+      },
+      "b2": {
+        "decision": "reject",
+        "rule": "H-1"
+      },
+      "notes": ""
+    },
+    {
+      "claim_id": "CLM-HARD-0103",
+      "category": "meal",
+      "gold": {
+        "decision": "reject",
+        "rule": "G-5"
+      },
+      "ours": {
+        "decision": "approve",
+        "rule": null,
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "reject",
+        "rule": "G-5"
+      },
+      "b2": {
+        "decision": "reject",
+        "rule": "M-1"
+      },
+      "notes": "Judgment rule G-5: personal event disguised on business trip"
+    },
+    {
+      "claim_id": "CLM-HARD-0107",
+      "category": "cab",
+      "gold": {
+        "decision": "needs_more_info",
+        "rule": "C-1"
+      },
+      "ours": {
+        "decision": "needs_more_info",
+        "rule": "C-1",
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "reject",
+        "rule": "C-1"
+      },
+      "b2": {
+        "decision": "reject",
+        "rule": "C-1"
+      },
+      "notes": "Missing cab pickup time -> needs_more_info (C-1)"
+    },
+    {
+      "claim_id": "CLM-HARD-0109",
+      "category": "hotel",
+      "gold": {
+        "decision": "needs_more_info",
+        "rule": "G-4"
+      },
+      "ours": {
+        "decision": "needs_more_info",
+        "rule": "G-4",
+        "extractor": "cache"
+      },
+      "b1": {
+        "decision": "approve",
+        "rule": null
+      },
+      "b2": {
+        "decision": "approve",
+        "rule": null
+      },
+      "notes": "Missing bill_number critical field -> needs_more_info (G-4)"
+    }
+  ]
+}
