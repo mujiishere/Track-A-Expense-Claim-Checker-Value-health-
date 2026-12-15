@@ -1,0 +1,78 @@
+{
+  "extract:970108969a8d21c4c41ea718": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-101",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali",
+        "amount": 650.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:1678956f3f742dd0e2ef706e": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-102",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 950.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 950.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:ea67ac2e20582cd9cbf43d80": {
+    "vendor": "Udupi Sagar",
+    "bill_number": "INV-101-d49df26b",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 650.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Thali",
+        "amount": 650.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  },
+  "extract:604c598a9655e90cd853d618": {
+    "vendor": "Spice Garden",
+    "bill_number": "INV-102-d49df26b",
+    "bill_date": "2026-02-02",
+    "bill_time": null,
+    "amount": 950.0,
+    "category": "meal",
+    "gst_number": "29ABCDE1234F1Z5",
+    "items": [
+      {
+        "description": "Dinner",
+        "amount": 950.0
+      }
+    ],
+    "notes": null,
+    "nights": null,
+    "is_airport_trip": false,
+    "has_alcohol": false
+  }
+}

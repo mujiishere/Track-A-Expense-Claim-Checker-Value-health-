@@ -1,0 +1,13 @@
+-- Query:
+SELECT rule_id, title, ts_rank(tsv, plainto_tsquery('english', 'meal alcohol daily cap')) AS rank FROM policy_rules WHERE category IN ('meal', 'general') ORDER BY rank DESC LIMIT 5;
+
+-- Plan (with index):
+Limit  (cost=1.28..1.29 rows=5 width=34) (actual time=0.035..0.036 rows=5 loops=1)
+  ->  Sort  (cost=1.28..1.30 rows=7 width=34) (actual time=0.035..0.035 rows=5 loops=1)
+        Sort Key: (ts_rank(tsv, '''meal'' & ''alcohol'' & ''daili'' & ''cap'''::tsquery)) DESC
+        Sort Method: quicksort  Memory: 25kB
+        ->  Seq Scan on policy_rules  (cost=0.00..1.18 rows=7 width=34) (actual time=0.006..0.011 rows=7 loops=1)
+              Filter: ((category)::text = ANY ('{meal,general}'::text[]))
+              Rows Removed by Filter: 6
+Planning Time: 0.585 ms
+Execution Time: 0.046 ms
