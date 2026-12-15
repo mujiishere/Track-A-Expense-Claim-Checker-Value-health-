@@ -2,9 +2,15 @@ from __future__ import annotations
 
 import re
 from datetime import date, datetime, time
-from typing import Iterable
+from decimal import Decimal
+from typing import Any, Iterable
 
 from src.models import BillExtraction
+
+
+def money(value: Any) -> Decimal:
+    """Convert numeric or string currency values into Decimal quantized to 0.01."""
+    return Decimal(str(value)).quantize(Decimal("0.01"))
 
 # Exact GSTIN regex from Track A Additions plan
 GST_REGEX = re.compile(r"^\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z]$")
@@ -116,7 +122,7 @@ def validate_extraction(extraction: BillExtraction) -> tuple[list[str], list[str
         missing_critical.append("vendor")
     if extraction.bill_date is None:
         missing_critical.append("bill_date")
-    if extraction.amount is None:
+    if extraction.amount is None or money(extraction.amount) <= Decimal("0.00"):
         missing_critical.append("amount")
     if extraction.category is None:
         missing_critical.append("category")
@@ -124,13 +130,13 @@ def validate_extraction(extraction: BillExtraction) -> tuple[list[str], list[str
         missing_critical.append("bill_number")
 
     if extraction.amount is not None and extraction.items:
-        item_sum = round(sum(item.amount for item in extraction.items), 2)
-        if abs(item_sum - extraction.amount) > 2.0:
+        item_sum = sum((money(item.amount) for item in extraction.items), Decimal("0.00"))
+        if abs(item_sum - money(extraction.amount)) > Decimal("2.00"):
             warnings.append(
-                f"items_sum_mismatch: items total {item_sum:.2f} != bill amount {extraction.amount:.2f}"
+                f"items_sum_mismatch: items total {item_sum:.2f} != bill amount {money(extraction.amount):.2f}"
             )
 
-    if extraction.amount is not None and extraction.amount > 500:
+    if extraction.amount is not None and money(extraction.amount) > Decimal("500.00"):
         if not validate_gst(extraction.gst_number):
             warnings.append("invalid_or_missing_gst")
 

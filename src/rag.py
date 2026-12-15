@@ -96,6 +96,14 @@ DEFAULT_POLICY_RULES: list[PolicyRule] = [
         params={"nightly_hard_cap_inr": 8000.0},
     ),
     PolicyRule(
+        rule_id="H-3",
+        category="hotel",
+        rule_type="structured",
+        title="Maximum Hotel Nights",
+        rule_text="A single hotel claim may cover at most 7 nights.",
+        params={"nights_max": 7},
+    ),
+    PolicyRule(
         rule_id="T-1",
         category="train",
         rule_type="structured",
@@ -110,6 +118,14 @@ DEFAULT_POLICY_RULES: list[PolicyRule] = [
         title="Tatkal / Cancellation Charges",
         rule_text="Tatkal charges are allowed only for urgent business travel; voluntary cancellation fees are rejected.",
         params={},
+    ),
+    PolicyRule(
+        rule_id="T-3",
+        category="train",
+        rule_type="structured",
+        title="Maximum Train Fare Cap",
+        rule_text="Train tickets exceeding 5000 INR per journey are rejected under standard policy.",
+        params={"per_claim_cap_inr": 5000.0},
     ),
 ]
 

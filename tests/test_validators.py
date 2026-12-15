@@ -52,3 +52,15 @@ def test_validate_extraction_sum_mismatch():
     missing, warnings = validate_extraction(ext)
     assert missing == []
     assert any(w.startswith("items_sum_mismatch") for w in warnings)
+
+
+def test_validate_extraction_rejects_zero_amount():
+    ext = BillExtraction(
+        vendor="MTR",
+        bill_number="B-0",
+        bill_date=date(2026, 2, 2),
+        amount=0.0,
+        category="meal",
+    )
+    missing, _ = validate_extraction(ext)
+    assert "amount" in missing

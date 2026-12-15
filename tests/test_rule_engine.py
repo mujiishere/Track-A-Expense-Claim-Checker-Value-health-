@@ -101,3 +101,38 @@ def test_citation_guardrail_discards_unretrieved_rule():
     kept, notes = apply_citation_guardrail("X-99", retrieved)
     assert kept is None
     assert len(notes) == 1
+
+
+def test_hotel_max_nights_and_train_hard_cap():
+    h_long = BillExtraction(
+        vendor="Lemon Tree", bill_number="H-8N", bill_date=date(2026, 2, 2),
+        amount=8000.0, category="hotel", gst_number="29ABCDE1234F1Z5", nights=8
+    )
+    dec, rule_id, _, _ = aggregate_findings(evaluate_structured_rules(_claim(), h_long))
+    assert dec == "reject"
+    assert rule_id == "H-3"
+
+    t_over = BillExtraction(
+        vendor="IRCTC", bill_number="T-5001", bill_date=date(2026, 2, 2),
+        amount=5001.0, category="train", gst_number="29ABCDE1234F1Z5"
+    )
+    dec_t, rule_t, _, _ = aggregate_findings(evaluate_structured_rules(_claim(prior_approval_id="APR-1"), t_over))
+    assert dec_t == "reject"
+    assert rule_t == "T-3"
+
+
+def test_decimal_meal_cap_precision():
+    ext = BillExtraction(
+        vendor="Cafe", bill_number="M-400", bill_date=date(2026, 2, 2),
+        amount=400.00, category="meal"
+    )
+    dec_ok, _, _, _ = aggregate_findings(evaluate_structured_rules(_claim(), ext, daily_meal_total_existing=400.00))
+    assert dec_ok == "approve"
+
+    ext_over = BillExtraction(
+        vendor="Cafe", bill_number="M-400-1", bill_date=date(2026, 2, 2),
+        amount=400.01, category="meal"
+    )
+    dec_rej, rule_id, _, _ = aggregate_findings(evaluate_structured_rules(_claim(), ext_over, daily_meal_total_existing=400.00))
+    assert dec_rej == "reject"
+    assert rule_id == "M-1"

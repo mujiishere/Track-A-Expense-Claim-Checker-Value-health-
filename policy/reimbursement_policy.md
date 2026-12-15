@@ -33,10 +33,12 @@ Currency: INR (₹)
 
 - **H-1 [structured] Nightly Hotel Cap & Prior Approval**: Hotel accommodation up to **₹4,000 per night** is eligible for standard grades. Stays exceeding **₹4,000 per night** require a valid `prior_approval_id`; missing prior approval triggers `needs_more_info`.
 - **H-2 [structured] Maximum Hotel Cap**: Hotel stays exceeding **₹8,000 per night** regardless of grade or approval are rejected unless executive exception applies (not covered under standard policy).
+- **H-3 [structured] Maximum Hotel Nights**: A single hotel claim may cover at most **7 nights**; stays exceeding 7 nights are rejected.
 
 ---
 
 ## 5. Train Travel
 
-- **T-1 [structured] Eligible Train Class & Fare Cap**: Train travel (IRCTC / Indian Railways) is reimbursable up to **₹3,500** per ticket for AC 3-Tier / AC Chair Car / Sleeper. Tickets above **₹3,500** require `prior_approval_id` (otherwise `needs_more_info`).
+- **T-1 [structured] Eligible Train Class & Fare Cap**: Train travel (IRCTC / Indian Railways) is reimbursable up to **₹3,500** per ticket for AC 3-Tier / AC Chair Car / Sleeper. Tickets above **₹3,500** (up to ₹5,000) require `prior_approval_id` (otherwise `needs_more_info`).
 - **T-2 [judgment] Tatkal / Cancellation Charges**: Tatkal surcharge is reimbursable only when justified by urgent business travel in `trip_purpose`; voluntary cancellation fees are rejected.
+- **T-3 [structured] Maximum Train Fare Cap**: Train tickets exceeding **₹5,000** per journey are rejected under standard policy.

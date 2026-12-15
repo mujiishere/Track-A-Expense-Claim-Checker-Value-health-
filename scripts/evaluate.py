@@ -16,11 +16,19 @@ from src.rag import DEFAULT_POLICY_RULES, retrieve_rules_in_memory
 from src.rule_engine import aggregate_findings, evaluate_structured_rules
 
 
+def majority_label(labels: list[str]) -> str:
+    """Deterministic majority-class baseline (tie-broken lexicographically)."""
+    counts = Counter(labels)
+    if not counts:
+        raise ValueError("cannot compute baseline from an empty set")
+    return sorted(counts, key=lambda label: (-counts[label], label))[0]
+
+
 def evaluate_dataset(path: Path, output_predictions: Path | None = None) -> dict:
     claims = json.loads(path.read_text(encoding="utf-8"))
     gold_decisions = [c["expected_decision"] for c in claims]
-    majority_label = Counter(gold_decisions).most_common(1)[0][0]
-    b0_correct = sum(1 for g in gold_decisions if g == majority_label)
+    maj_label = majority_label(gold_decisions)
+    b0_correct = sum(1 for g in gold_decisions if g == maj_label)
 
     correct = 0
     rule_correct = 0

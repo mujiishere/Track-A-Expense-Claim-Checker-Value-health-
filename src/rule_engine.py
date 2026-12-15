@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from datetime import time
+from decimal import Decimal
 from typing import Any
 
 from src.models import (
@@ -10,7 +11,7 @@ from src.models import (
     PolicyRule,
     RuleFinding,
 )
-from src.validators import contains_alcohol, validate_extraction
+from src.validators import contains_alcohol, money, validate_extraction
 
 
 def evaluate_structured_rules(
@@ -92,7 +93,8 @@ def evaluate_structured_rules(
             )
 
     cat = extraction.category
-    amount = extraction.amount or 0.0
+    amount_dec = money(extraction.amount) if extraction.amount is not None else Decimal("0.00")
+    amount = float(amount_dec)
 
     if cat == "meal":
         has_alc = extraction.has_alcohol or contains_alcohol(
@@ -111,21 +113,22 @@ def evaluate_structured_rules(
                 )
             )
 
-        projected_day_total = round(daily_meal_total_existing + amount, 2)
-        if projected_day_total > 800.0:
+        existing_dec = money(daily_meal_total_existing)
+        projected_dec = existing_dec + amount_dec
+        if projected_dec > Decimal("800.00"):
             findings.append(
                 RuleFinding(
                     rule_id="M-1",
                     outcome="reject",
                     category_tag="hard_violation",
                     reason=(
-                        f"Rejected under M-1: day meal total ₹{projected_day_total:.2f} "
+                        f"Rejected under M-1: day meal total ₹{projected_dec:.2f} "
                         f"exceeds the ₹800.00 daily cap."
                     ),
                     evidence={
-                        "existing_day_total": daily_meal_total_existing,
-                        "bill_amount": amount,
-                        "day_total": projected_day_total,
+                        "existing_day_total": float(existing_dec),
+                        "bill_amount": float(amount_dec),
+                        "day_total": float(projected_dec),
                         "cap": 800.0,
                     },
                 )
@@ -158,38 +161,49 @@ def evaluate_structured_rules(
                         evidence={"bill_time": t.strftime("%H:%M"), "is_airport_trip": False},
                     )
                 )
-        if amount > 1500.0 and not claim.prior_approval_id:
+        if amount_dec > Decimal("1500.00") and not claim.prior_approval_id:
             findings.append(
                 RuleFinding(
                     rule_id="C-2",
                     outcome="needs_more_info",
                     category_tag="approval_or_evidence_missing",
-                    reason=f"Needs more info under C-2: cab fare ₹{amount:.2f} exceeds ₹1,500 without prior approval.",
+                    reason=f"Needs more info under C-2: cab fare ₹{amount_dec:.2f} exceeds ₹1,500 without prior approval.",
                     evidence={"amount": amount, "threshold": 1500.0, "prior_approval_id": None},
                 )
             )
 
     elif cat == "hotel":
         nights = extraction.nights or max(1, (claim.travel_end_date - claim.travel_start_date).days or 1)
-        per_night = round(amount / nights, 2)
-        if per_night > 8000.0:
+        if nights > 7:
+            findings.append(
+                RuleFinding(
+                    rule_id="H-3",
+                    outcome="reject",
+                    category_tag="hard_violation",
+                    reason=f"Rejected under H-3: hotel stay of {nights} nights exceeds maximum 7 nights.",
+                    evidence={"nights": nights, "nights_max": 7},
+                )
+            )
+        per_night_dec = (amount_dec / Decimal(nights)).quantize(Decimal("0.01"))
+        per_night = float(per_night_dec)
+        if per_night_dec > Decimal("8000.00"):
             findings.append(
                 RuleFinding(
                     rule_id="H-2",
                     outcome="reject",
                     category_tag="hard_violation",
-                    reason=f"Rejected under H-2: hotel rate ₹{per_night:.2f}/night exceeds maximum cap ₹8,000/night.",
+                    reason=f"Rejected under H-2: hotel rate ₹{per_night_dec:.2f}/night exceeds maximum cap ₹8,000/night.",
                     evidence={"per_night": per_night, "nights": nights, "hard_cap": 8000.0},
                 )
             )
-        elif per_night > 4000.0 and not claim.prior_approval_id:
+        elif per_night_dec > Decimal("4000.00") and not claim.prior_approval_id:
             findings.append(
                 RuleFinding(
                     rule_id="H-1",
                     outcome="needs_more_info",
                     category_tag="approval_or_evidence_missing",
                     reason=(
-                        f"Needs more info under H-1: hotel rate ₹{per_night:.2f}/night exceeds ₹4,000/night "
+                        f"Needs more info under H-1: hotel rate ₹{per_night_dec:.2f}/night exceeds ₹4,000/night "
                         "without prior approval."
                     ),
                     evidence={"per_night": per_night, "nights": nights, "threshold": 4000.0},
@@ -197,13 +211,23 @@ def evaluate_structured_rules(
             )
 
     elif cat == "train":
-        if amount > 3500.0 and not claim.prior_approval_id:
+        if amount_dec > Decimal("5000.00"):
+            findings.append(
+                RuleFinding(
+                    rule_id="T-3",
+                    outcome="reject",
+                    category_tag="hard_violation",
+                    reason=f"Rejected under T-3: train fare ₹{amount_dec:.2f} exceeds maximum ₹5,000 cap.",
+                    evidence={"amount": amount, "per_claim_cap": 5000.0},
+                )
+            )
+        elif amount_dec > Decimal("3500.00") and not claim.prior_approval_id:
             findings.append(
                 RuleFinding(
                     rule_id="T-1",
                     outcome="needs_more_info",
                     category_tag="approval_or_evidence_missing",
-                    reason=f"Needs more info under T-1: train fare ₹{amount:.2f} exceeds ₹3,500 without prior approval.",
+                    reason=f"Needs more info under T-1: train fare ₹{amount_dec:.2f} exceeds ₹3,500 without prior approval.",
                     evidence={"amount": amount, "threshold": 3500.0},
                 )
             )
